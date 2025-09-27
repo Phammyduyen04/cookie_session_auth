@@ -86,8 +86,6 @@ To access the profile of the logged-in user, send a `GET` request to `/profile` 
 **Expected Response:**
 - **Status Code**: 200 OK
 - **Body**: The user's profile information.
-
-```
 ![alt text](image-5.png)
 ---
 
@@ -112,6 +110,8 @@ To log out, send a `GET` request to `/logout`. This will remove the session and 
 ![alt text](image-6.png)
 ![alt text](image-7.png)
 ![alt text](image-8.png)
+
+
 After logging out, verify that the session has been deleted from the database and the cookie is no longer available.
 
 ---
